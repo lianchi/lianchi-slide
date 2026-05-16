@@ -1,0 +1,9 @@
+{
+  "slug": "signal",
+  "name": "Signal",
+  "visualProfile": "机构感、值得信赖、考究、有分量；深海军蓝、暖奶油纸、Source Serif 4 标题、DM Sans 正文、IBM Plex Mono 标签、古金色斜体强调和咨询式细线系统",
+  "bestFor": "投资者宣讲、董事会演示、咨询交付、法律与政策简报，以及需要安静权威感的场景",
+  "styleEntry": "styles/index.css",
+  "layouts": ["brief"],
+  "components": ["MetricRow", "BriefTable"]
+}

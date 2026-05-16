@@ -1,0 +1,9 @@
+{
+  "slug": "8-bit-orbit",
+  "name": "8-Bit Orbit",
+  "visualProfile": "复古科技、俏皮、赛博朋克、活力；深色 CRT 网格、像素边框、霓虹粉/青/黄、星场和轨道图形",
+  "bestFor": "游戏、Web3、黑客松、复古数字感技术分享",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "center", "orbit"],
+  "components": ["MetricGrid", "Metric"]
+}

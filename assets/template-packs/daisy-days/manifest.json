@@ -1,0 +1,9 @@
+{
+  "slug": "daisy-days",
+  "name": "Daisy Days",
+  "visualProfile": "欢快、俏皮、温暖、阳光、治愈；奶油底、Fredoka One 圆润标题、粗描边圆角卡片、雏菊和星星装饰、粉绿黄蓝的柔体彩色块",
+  "bestFor": "教育内容、儿童和家庭主题、社区工作坊、创作者作品集、需要降低距离感的内部启动会",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "card", "default"],
+  "components": ["Decor", "WeekGrid", "WeekDay", "Timeline", "TimelineItem", "InfoGrid", "InfoCard"]
+}

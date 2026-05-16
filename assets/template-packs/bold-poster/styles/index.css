@@ -1,0 +1,122 @@
+@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Shrikhand&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+  /* 调色板 */
+  --theme-bg: #fff;
+  --theme-fg: #1c1410;
+  --theme-primary: #d8000f;
+  --theme-secondary: #f5f2ef;
+  --theme-accent: #d8000f;
+  --theme-muted: rgba(28, 20, 16, 0.62);
+  --theme-surface: #f5f2ef;
+  --theme-border: #1c1410;
+
+  /* 字体 */
+  --theme-display: "Shrikhand", cursive;
+  --theme-body: "Libre Baskerville", "Noto Serif SC", serif;
+  --theme-mono: "Space Grotesk", "Noto Sans SC", sans-serif;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  position: relative;
+  padding: 0 !important;
+  overflow: hidden;
+  background: var(--theme-bg) !important;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-body);
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3 {
+  color: var(--theme-fg);
+  font-family: var(--theme-display);
+  letter-spacing: 0;
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 45px;
+  line-height: 1;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 34px;
+  line-height: 1.05;
+}
+
+h3 {
+  margin: 0 0 12px;
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+p {
+  margin: 16px 0 0;
+  font-size: 16px;
+  line-height: 1.72;
+}
+
+strong {
+  font-family: var(--theme-mono);
+  font-weight: 700;
+}
+
+em {
+  font-style: italic;
+}
+
+/* 列表 */
+ul, ol {
+  margin: 16px 0 0;
+  padding-left: 1.2em;
+  font-size: 16px;
+  line-height: 1.72;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+li::marker {
+  color: var(--theme-primary);
+}
+
+/* 引用 */
+blockquote {
+  margin: 24px 0 0;
+  padding: 0 0 0 24px;
+  border-left: 4px solid var(--theme-primary);
+  font-family: var(--theme-display);
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+blockquote p {
+  max-width: none;
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* 代码 */
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.9em;
+  background: var(--theme-surface);
+  padding: 2px 6px;
+}
+
+.slidev-layout pre {
+  margin-top: 24px;
+  border: 1px solid var(--theme-border);
+  background: var(--theme-surface);
+}
+
+.slidev-layout pre code {
+  background: none;
+  padding: 0;
+}

@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo+Narrow:wght@400;500;600;700&family=Caveat+Brush&family=DM+Mono:wght@400;500&family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;700&display=swap");
+
+:root {
+  --theme-blue: #2c3e80;
+  --theme-blue-deep: #1a2652;
+  --theme-orange: #d17d2a;
+  --theme-orange-deep: #a86221;
+  --theme-red: #b33024;
+  --theme-red-deep: #7a2118;
+  --theme-cream: #f2e7d3;
+  --theme-paper: #ece8dd;
+  --theme-ink: #1a1a1a;
+  
+  --theme-bg: var(--theme-paper);
+  --theme-fg: var(--theme-ink);
+  
+  --theme-display: "Alfa Slab One", "Noto Serif SC", serif;
+  --theme-body: "Archivo Narrow", "Noto Sans SC", sans-serif;
+  --theme-mono: "DM Mono", "Noto Sans Mono", monospace;
+  --theme-script: "Caveat Brush", cursive;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-body);
+  background: #111;
+}
+
+.slidev-layout .my-auto.w-full:has(> .pp-page) {
+  height: 100%;
+  min-height: 0;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: inherit;
+  font-family: var(--theme-display);
+  letter-spacing: 0;
+  line-height: 1.05;
+  text-transform: uppercase;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+h1 { font-size: 47px; }
+h2 { font-size: 45px; }
+h3 { font-size: 44px; }
+
+h1 em, h2 em, h3 em {
+  font-family: var(--theme-script);
+  font-style: normal;
+  text-transform: none;
+  font-size: 0.8em;
+  display: inline-block;
+  transform: rotate(-5deg);
+  color: var(--theme-orange);
+}
+
+p {
+  margin: 16px 0 0;
+  font-size: 24px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: inherit;
+}
+
+strong {
+  font-weight: 700;
+}
+
+ul, ol {
+  margin: 24px 0 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+li {
+  position: relative;
+  padding-left: 48px;
+  margin-bottom: 16px;
+  font-size: 22px;
+  line-height: 1.35;
+}
+
+li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 20px;
+  height: 20px;
+  background: currentColor;
+}
+
+blockquote {
+  margin: 48px 0 0;
+  font-family: var(--theme-display);
+  font-size: 64px;
+  line-height: 1.05;
+  text-transform: uppercase;
+  border: none;
+  padding: 0;
+}
+
+/* 共享容器 */
+.pp-page {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 56px; /* 增加到 56px 以避开 48px inset + 8px border */
+  background: var(--theme-paper) !important;
+  color: var(--theme-ink) !important; /* 显式设置默认文字色 */
+  display: flex;
+  flex-direction: column;
+  --theme-shadow-1: var(--theme-red);
+  --theme-shadow-2: var(--theme-red-deep);
+}
+
+.pp-page.blue { 
+  background: var(--theme-blue) !important; 
+  color: var(--theme-cream) !important; 
+  --theme-shadow-1: var(--theme-orange);
+  --theme-shadow-2: var(--theme-red);
+}
+
+.pp-page.orange { 
+  background: var(--theme-orange) !important; 
+  color: var(--theme-blue-deep) !important; 
+  --theme-shadow-1: var(--theme-red);
+  --theme-shadow-2: var(--theme-ink);
+}
+
+/* The Heavy Frame */
+.pp-frame {
+  position: absolute;
+  inset: 48px;
+  border: 6px solid currentColor;
+  pointer-events: none;
+  z-index: 10;
+}
+
+
+.pp-body {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  padding: 24px 32px 0;
+}
+
+
+/* Poster Page Specifics */
+.pp-page.blue h1 span:first-child {
+  color: var(--theme-orange);
+}
+
+.pp-page.blue h1 span:last-child {
+  color: var(--theme-cream);
+}
+/* Shadow System */
+.pp-shadow {
+  text-shadow: 4px 4px 0 var(--theme-shadow-1);
+}

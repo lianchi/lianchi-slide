@@ -1,0 +1,9 @@
+{
+  "slug": "broadside",
+  "name": "Broadside",
+  "visualProfile": "杂志排版、戏剧性、张扬、报纸感；橙色环境页、超大窄体标题、黑底/橙底切换、报纸式分栏和编号",
+  "bestFor": "品牌宣言、设计演讲、中英双语幻灯片、强对比商业报告",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "center"],
+  "components": ["Grid", "Cell"]
+}

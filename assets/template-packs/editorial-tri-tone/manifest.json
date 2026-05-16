@@ -1,0 +1,9 @@
+{
+  "slug": "editorial-tri-tone",
+  "name": "Editorial Tri-Tone",
+  "visualProfile": "杂志排版、温暖、刻意、氛围感；粉、黄、酒红三色纪律，Bricolage Grotesque 粗标题，Instrument Serif 斜体点睛，胶囊词组、对半宣言页、超大统计数字和杂志卡片网格",
+  "bestFor": "时尚品牌幻灯片、生活方式媒体、艺术指导评审、三色调品牌表达、需要用排版感替代中性冷淡风的商业汇报",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "split", "stat"],
+  "components": ["PillCluster", "ValueGrid", "ValueCard", "Panel", "StatRows", "StatRow"]
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "stencil-tablet",
+  "name": "Stencil and Tablet",
+  "visualProfile": "档案感、泥土气息、触感、考究、图形化；骨白纸、黑色底、Stardos Stencil 模板字、Barlow Condensed 标签、有机石板卡、泥土色和手册式图形结构",
+  "bestFor": "博物馆和文化机构幻灯片、艺术和建筑品牌、长篇研究，以及像战地手册或实体档案一样的演示",
+  "styleEntry": "styles/index.css",
+  "layouts": ["archive"],
+  "components": ["TabletCard"]
+}

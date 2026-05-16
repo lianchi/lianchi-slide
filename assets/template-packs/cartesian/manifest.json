@@ -1,0 +1,9 @@
+{
+  "slug": "cartesian",
+  "name": "Cartesian",
+  "visualProfile": "安静、考究、优雅、温暖极简；温暖纸色、Playfair Display 衬线、几何圆弧、坐标式分栏和克制注释",
+  "bestFor": "投资理念、白皮书、研究长文、画廊和文化类幻灯片",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "statement", "agenda"],
+  "components": ["AgendaList", "AgendaItem", "CartesianArcs"]
+}

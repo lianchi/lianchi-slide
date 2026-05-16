@@ -1,0 +1,9 @@
+{
+  "slug": "bold-poster",
+  "name": "Bold Poster",
+  "visualProfile": "醒目、杂志排版、张扬、自信；Shrikhand 巨型标题、红黑撞色、倾斜文字、海报式 statement 和 summary highlight",
+  "bestFor": "品牌宣言、创始人愿景、文化推介、强观点主题演讲",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "center", "statement"],
+  "components": ["TextColumns", "HighlightGrid", "Highlight"]
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "neo-grid-bold",
+  "name": "Neo-Grid Bold",
+  "visualProfile": "自信、有力、杂志排版、现代；灰底、荧光黄强调、粗网格分栏、Space Grotesk 大标题、黑白卡片和数据驱动的版式系统",
+  "bestFor": "设计导向的推介、创始人演讲、会议主题演讲，以及数据密集的图表或流程演示",
+  "styleEntry": "styles/index.css",
+  "layouts": ["default"],
+  "components": ["Card", "MetricCard"]
+}

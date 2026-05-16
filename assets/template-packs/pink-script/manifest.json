@@ -1,0 +1,9 @@
+{
+  "slug": "pink-script",
+  "name": "Pink Script",
+  "visualProfile": "夜间、氛围感、奢华、表现力强；黑色夜场背景、霓虹粉、Instrument Serif 斜体巨字、Inter 细体大写、发光脚注、细粉色发丝线和胶片颗粒感",
+  "bestFor": "时尚品牌、夜生活和酒类发布、奢侈品展示，以及需要致命自信感的科技或商业推介",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default"],
+  "components": ["EditorialList", "EditorialRow", "StatCard"]
+}

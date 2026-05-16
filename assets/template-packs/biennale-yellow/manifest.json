@@ -1,0 +1,9 @@
+{
+  "slug": "biennale-yellow",
+  "name": "Biennale Yellow",
+  "visualProfile": "杂志排版、氛围感、温暖、文化机构、海报感；暖羊皮纸底、太阳黄大色块、Instrument Serif 巨型标题、展览信息栏",
+  "bestFor": "艺术双年展、博物馆计划、展览介绍、设计会议手册",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "center", "spread"],
+  "components": ["InfoBar", "InfoItem", "ScheduleItem"]
+}

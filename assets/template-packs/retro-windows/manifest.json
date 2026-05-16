@@ -1,0 +1,9 @@
+{
+  "slug": "retro-windows",
+  "name": "Retro Windows",
+  "visualProfile": "怀旧、复古、极客、俏皮；Windows 95 窗口外壳、蓝色标题栏、像素按钮、灰色系统背景、CRT 扫描线和复古状态栏",
+  "bestFor": "Y2K 美学品牌、复古游戏、90 年代氛围创作者作品集、以玩梗和怀旧为核心诉求的演示",
+  "styleEntry": "styles/index.css",
+  "layouts": ["desktop", "dialog"],
+  "components": ["WinButton", "WinIcon"]
+}

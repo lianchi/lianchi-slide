@@ -1,0 +1,9 @@
+{
+  "slug": "soft-editorial",
+  "name": "Soft Editorial",
+  "visualProfile": "文艺、优雅、安静、古典温暖；暖奶油纸、Cormorant Garamond 大衬线、Work Sans 正文、粉柠桃鼠尾草色点、首字下沉、杂志式双栏与柔和脚注",
+  "bestFor": "杂志长篇专题、长篇品牌故事、画廊和博物馆幻灯片，以及需要周末副刊温暖感的演示",
+  "styleEntry": "styles/index.css",
+  "layouts": ["editorial", "columns"],
+  "components": ["SoftSwatches"]
+}

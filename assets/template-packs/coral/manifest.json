@@ -1,0 +1,9 @@
+{
+  "slug": "coral",
+  "name": "Coral",
+  "visualProfile": "醒目、温暖、现代、自信；上下切分的封面、珊瑚红和米色对撞、Bebas Neue 大标题、zigzag 装饰层",
+  "bestFor": "时尚、美容、生活方式品牌、创意机构凭证、温暖的技术或研究幻灯片",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "section"],
+  "components": ["PillGrid", "Pill", "StatGrid", "Stat"]
+}

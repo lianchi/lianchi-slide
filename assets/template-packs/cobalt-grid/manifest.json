@@ -1,0 +1,9 @@
+{
+  "slug": "cobalt-grid",
+  "name": "Cobalt Grid",
+  "visualProfile": "编辑排版、设计研究、现代主义、单色调；象牙纸底、钴蓝网格、Newsreader 斜体大标题、细 hairline 和 QR 像素块",
+  "bestFor": "设计研究简报、艺术出版物、趋势报告、建筑和学术演讲",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "patch"],
+  "components": ["NoteGrid", "Note", "PixelPatch"]
+}

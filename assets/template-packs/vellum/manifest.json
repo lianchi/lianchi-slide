@@ -1,0 +1,9 @@
+{
+  "slug": "vellum",
+  "name": "Vellum",
+  "visualProfile": "学术、文艺、考究、安静、智性；深蓝整场、暖黄色文字、Cormorant Garamond 斜体标题、DM Sans 正文、Courier Prime 注释、无反色主题和静态学术感",
+  "bestFor": "研究综述、白皮书、学术和政策简报，以及需要平静智性氛围的演示",
+  "styleEntry": "styles/index.css",
+  "layouts": ["scholar"],
+  "components": ["VellumNote"]
+}

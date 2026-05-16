@@ -1,0 +1,9 @@
+{
+  "slug": "playful",
+  "name": "Playful",
+  "visualProfile": "温暖、平易近人、独立制作、友好；桃色暖底、Syne 大标题、Space Grotesk 正文、手绘 blob、粗糙边框、撕纸边和随意 doodle",
+  "bestFor": "创作者作品集、独立产品发布、生活方式品牌，以及想显得友好有人情味的演示",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default"],
+  "components": ["Blob", "RoughGrid", "RoughCard"]
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "monochrome",
+  "name": "Monochrome",
+  "visualProfile": "克制、文艺、档案感、账本感；黑白灰纸感、Jost 极轻体、Lora 斜体、账本式 chrome、细竖侧栏和像档案一样的页面节奏",
+  "bestFor": "用户研究综述、白皮书、学术和政策简报，也适合文字本身就是主角的技术或品牌幻灯片",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default"],
+  "components": ["InsightGrid", "InsightCard", "StatTable", "StatRow"]
+}

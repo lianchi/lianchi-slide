@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+  /* 调色板 */
+  --theme-bg: #fdfae7;
+  --theme-fg: #111;
+  --theme-primary: #1e2bfa;
+  --theme-secondary: #6b6b6b;
+  --theme-accent: #9a9a9a;
+  --theme-surface: rgba(30, 43, 250, .08);
+  --theme-muted: #6b6b6b;
+  --theme-border: rgba(30, 43, 250, .2);
+
+  /* 字体 */
+  --theme-display: "Space Grotesk", "Noto Serif SC", serif;
+  --theme-body: "Inter", "Noto Sans SC", sans-serif;
+  --theme-mono: ui-monospace, monospace;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  background: var(--theme-bg) !important;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-body);
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1 {
+  margin: 0 0 18px;
+  color: var(--theme-fg);
+  font-family: var(--theme-display);
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 1.04;
+}
+
+h2 {
+  margin: 0 0 14px;
+  color: var(--theme-fg);
+  font-family: var(--theme-display);
+  font-size: 29px;
+  font-weight: 650;
+  line-height: 1.08;
+}
+
+h3 {
+  margin: 0 0 10px;
+  color: var(--theme-fg);
+  font-family: var(--theme-display);
+  font-size: 28px;
+  font-weight: 600;
+}
+
+p {
+  margin: 14px 0 0;
+  color: var(--theme-fg);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+strong {
+  font-weight: 700;
+  color: var(--theme-primary);
+}
+
+em {
+  color: var(--theme-primary);
+  font-style: italic;
+}
+
+/* 列表 */
+ul, ol {
+  margin: 14px 0 0;
+  padding-left: 1.2em;
+  color: var(--theme-fg);
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+li::marker {
+  color: var(--theme-primary);
+}
+
+/* 引用 */
+blockquote {
+  max-width: 820px;
+  margin: 24px 0 0;
+  padding: 0 0 0 20px;
+  border-left: 4px solid var(--theme-primary);
+  font-family: var(--theme-display);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--theme-fg);
+}
+
+blockquote p {
+  max-width: none;
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* 代码 */
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.9em;
+  background: var(--theme-surface);
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.slidev-layout pre {
+  margin-top: 20px;
+  border: 1px solid var(--theme-border);
+}
+
+.slidev-layout pre code {
+  background: none;
+  padding: 0;
+}
+
+/* ========== 母版：共享 UI 元素 ========== */
+
+.blue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  color: var(--theme-primary);
+  font-family: var(--theme-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.blue-header .tag {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--theme-surface);
+  letter-spacing: 0;
+  text-transform: none;
+}

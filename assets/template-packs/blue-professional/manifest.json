@@ -1,0 +1,9 @@
+{
+  "slug": "blue-professional",
+  "name": "Blue Professional",
+  "visualProfile": "专业、现代、沉稳、可信赖；米色底、钴蓝强调、咨询式页眉、指标卡、dashboard 和条形进度",
+  "bestFor": "B2B SaaS 推介、咨询交付、顾问更新、投资者报告、研究综述",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "center", "split"],
+  "components": ["MetricGrid", "Metric", "StatusBarGrid", "StatusBar"]
+}

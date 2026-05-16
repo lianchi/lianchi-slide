@@ -1,0 +1,175 @@
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Tektur:wght@500;700;800;900&display=swap");
+
+:root {
+  /* 调色板 */
+  --theme-bg: #0a0e27;
+  --theme-fg: #e2d5f2;
+  --theme-primary: #f0a6ca;
+  --theme-secondary: #5edcf4;
+  --theme-accent: #f4d03f;
+  --theme-surface: rgba(15, 27, 61, 0.92);
+  --theme-muted: rgba(226, 213, 242, 0.55);
+
+  /* 字体 */
+  --theme-display: "Tektur", "Noto Sans SC", system-ui, sans-serif;
+  --theme-body: "Chakra Petch", "Noto Sans SC", system-ui, sans-serif;
+  --theme-mono: "Space Mono", monospace;
+
+  /* 签名特征 */
+  --theme-border: 2px solid var(--theme-secondary);
+  --theme-shadow: 4px 0 0 var(--theme-secondary), 0 4px 0 var(--theme-secondary), 8px 8px 0 rgba(244, 208, 63, 0.85);
+}
+
+/* ========== 母版：全局基底 + CRT 特色背景 ========== */
+
+.slidev-layout {
+  position: relative;
+  padding: 0 !important;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(94, 220, 244, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(94, 220, 244, 0.07) 1px, transparent 1px),
+    var(--theme-bg) !important;
+  background-size: 40px 40px, 40px 40px, auto;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-body);
+}
+
+/* CRT 扫描线 */
+.slidev-layout::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg, transparent 0 2px, rgba(226, 213, 242, 0.045) 2px 4px);
+  mix-blend-mode: screen;
+  z-index: 0;
+}
+
+/* CRT 暗角 */
+.slidev-layout::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 45%, rgba(10, 14, 39, 0.5) 100%);
+  z-index: 0;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3 {
+  font-family: var(--theme-display);
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  max-width: 920px;
+  margin: 0 0 16px;
+  color: var(--theme-fg);
+  font-size: 50px;
+  font-weight: 900;
+  line-height: 0.9;
+  text-shadow: 4px 4px 0 var(--theme-primary), 8px 8px 0 rgba(94, 220, 244, 0.7);
+}
+
+h2 {
+  margin: 0 0 12px;
+  color: var(--theme-secondary);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+h3 {
+  margin: 0 0 8px;
+  color: var(--theme-secondary);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+p {
+  margin: 12px 0 0;
+  max-width: 680px;
+  color: rgba(226, 213, 242, 0.78);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+strong {
+  color: var(--theme-fg);
+}
+
+em {
+  color: var(--theme-primary);
+  font-style: italic;
+}
+
+/* 列表 */
+ul, ol {
+  margin: 16px 0 0;
+  padding-left: 1.2em;
+  color: rgba(226, 213, 242, 0.78);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+li::marker {
+  color: var(--theme-secondary);
+}
+
+/* 引用 */
+blockquote {
+  margin: 24px 0 0;
+  padding: 0 0 0 20px;
+  border-left: 4px solid var(--theme-primary);
+  color: rgba(226, 213, 242, 0.85);
+  font-size: 24px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+blockquote p {
+  max-width: none;
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+}
+
+/* 代码 */
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.9em;
+}
+
+.slidev-layout pre {
+  margin-top: 24px;
+  border: var(--theme-border);
+  box-shadow: 6px 6px 0 var(--theme-primary);
+}
+
+/* ========== 母版：共享 UI 元素 ========== */
+
+.orbit-chrome {
+  display: flex;
+  justify-content: space-between;
+  color: var(--theme-secondary);
+  font-family: var(--theme-mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.orbit-status {
+  display: flex;
+  justify-content: space-between;
+  color: var(--theme-muted);
+  font-family: var(--theme-mono);
+  font-size: 11px;
+}

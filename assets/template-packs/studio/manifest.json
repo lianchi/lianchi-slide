@@ -1,0 +1,9 @@
+{
+  "slug": "studio",
+  "name": "Studio",
+  "visualProfile": "触电、醒目、图形化、设计导向、高对比度；近黑和酸黄色双场景、Barlow 900 超重标题、IBM Plex Mono 元信息、近边距排版、大字即版面、强烈品牌宣言感",
+  "bestFor": "工作室凭证、创意机构推介、品牌展示、时尚品牌工作，以及希望幻灯片本身成为强烈品牌宣言的场景",
+  "styleEntry": "styles/index.css",
+  "layouts": ["agency"],
+  "components": ["StudioBlock"]
+}

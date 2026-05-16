@@ -1,0 +1,9 @@
+{
+  "slug": "peoples-platform",
+  "name": "People's Platform",
+  "visualProfile": "行动派、张扬、图形化、诚实；蓝橙红撞色、Alfa Slab One 巨字、Archivo Narrow 叙述体、DM Mono 口号标签、海报式框线和声明式分栏",
+  "bestFor": "文化评论、宣言、公民与社区幻灯片、设计演讲，以及需要用抗议海报能量代替企业级精致的场景",
+  "styleEntry": "styles/index.css",
+  "layouts": ["poster", "default"],
+  "components": ["BigStat", "ActionList", "ActionRow"]
+}

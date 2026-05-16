@@ -1,0 +1,9 @@
+{
+  "slug": "long-table",
+  "name": "Long Table",
+  "visualProfile": "温暖、亲密、现代、友好、小众、社交、好客；奶油纸感、暖红单色强调、Fraunces 斜体、Bricolage Grotesque 粗标题、胶囊标签、横向表格和菜单式卡片",
+  "bestFor": "私房菜、晚宴系列、创意工作室活动、会员推介，以及需要单一温暖强调色和现代杂志语气的幻灯片",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default"],
+  "components": ["PillRow", "Pill", "MenuGrid", "MenuCard", "StatTable", "StatRow"]
+}

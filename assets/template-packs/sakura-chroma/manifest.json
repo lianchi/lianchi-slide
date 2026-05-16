@@ -1,0 +1,9 @@
+{
+  "slug": "sakura-chroma",
+  "name": "Sakura Chroma",
+  "visualProfile": "复古、俏皮、卡哇伊科技、触感、产品目录；暖奶油纸、Big Shoulders Display 浓缩大标题、红粉橙绿蓝多色条、日文标签、花瓣圆形、半调纸纹和产品目录式格局",
+  "bestFor": "独立硬件品牌、音乐厂牌发行计划、复古工作室回顾，以及需要印刷产品个性和醒目色彩的幻灯片",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default"],
+  "components": ["SakuraPetals", "SakuraRail", "CatalogCard"]
+}

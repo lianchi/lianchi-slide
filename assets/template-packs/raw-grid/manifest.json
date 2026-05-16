@@ -1,0 +1,9 @@
+{
+  "slug": "raw-grid",
+  "name": "Raw Grid",
+  "visualProfile": "原始、有力、能量、自信；黑白粗线、粉绿浅色块、极粗无衬线标题、硬边阴影、neobrutalist 网格和直接的标签系统",
+  "bestFor": "创始人路演、加速器演示、独立发布、数据展示、对比表和流程图",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default"],
+  "components": ["BrutalGrid", "BrutalCard"]
+}

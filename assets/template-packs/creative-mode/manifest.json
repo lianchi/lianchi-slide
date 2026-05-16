@@ -1,0 +1,9 @@
+{
+  "slug": "creative-mode",
+  "name": "Creative Mode",
+  "visualProfile": "创意、自信、俏皮、设计导向；奶油纸底、粗黑边、Archivo Black 超大标题、粉绿橙黄撞色、开关海报、等距堆叠和四格统计",
+  "bestFor": "创意机构推介、设计工作室作品展示、广告提案、艺术指导评审、需要用视觉品味压住场面的技术或业务汇报",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "opener", "default", "stack"],
+  "components": ["SwitchPoster", "StatGrid", "Stat", "ProcessFlow", "ProcessStep"]
+}

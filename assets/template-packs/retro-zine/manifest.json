@@ -1,0 +1,9 @@
+{
+  "slug": "retro-zine",
+  "name": "Retro Zine",
+  "visualProfile": "手工、低保真、地下、温暖复古；旧纸米棕底、绿色单色油墨、Bebas Neue 大标题、Caveat 手写标注、粗黑分割线、印刷颗粒和旋转贴纸",
+  "bestFor": "独立杂志、出版物、音乐和艺术品牌，以及想呈现 Risograph 印刷温暖感的科技或商业幻灯片",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default"],
+  "components": ["ZineGrid", "ZineCard", "ZineStamp"]
+}

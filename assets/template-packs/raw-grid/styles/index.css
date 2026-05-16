@@ -1,0 +1,133 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;700;900&display=swap");
+
+:root {
+  --theme-bg: #ffffff;
+  --theme-ink: #0a0a0a;
+  --theme-pink: #f2d4cf;
+  --theme-green: #e5edd6;
+  --theme-yellow: #fff4bd;
+  --theme-gray: #f5f5f5;
+  
+  --theme-fg: var(--theme-ink);
+  
+  --theme-border-w: 3px;
+  --theme-border: var(--theme-border-w) solid var(--theme-ink);
+  --theme-shadow: 6px 6px 0 var(--theme-ink);
+  
+  --theme-display: "Space Grotesk", "Noto Sans SC", sans-serif;
+  --theme-body: "Inter", "Noto Sans SC", sans-serif;
+  --theme-mono: "JetBrains Mono", "Noto Sans Mono", monospace;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-body);
+  background: var(--theme-bg);
+}
+
+.slidev-layout .my-auto.w-full:has(> .rg-page) {
+  height: 100%;
+  min-height: 0;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--theme-fg);
+  font-family: var(--theme-display);
+  letter-spacing: -0.015em;
+  line-height: 1;
+  text-transform: uppercase;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+  font-weight: 800;
+}
+
+h1 { font-size: 57px; }
+h2 { font-size: 41px; }
+h3 { font-size: 32px; }
+
+p {
+  margin: 20px 0 0;
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+strong {
+  font-weight: 800;
+}
+
+ul, ol {
+  margin: 24px 0 0;
+  padding-left: 1.2em;
+}
+
+li {
+  margin-bottom: 12px;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.9em;
+  background: var(--theme-gray);
+  padding: 2px 6px;
+  border-radius: 4px;
+  border: 1px solid var(--theme-ink);
+}
+
+/* 共享容器 */
+.rg-page {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--theme-bg) !important;
+  color: var(--theme-ink) !important; /* 强制深色文字 */
+  display: flex;
+  flex-direction: column;
+}
+
+.rg-body {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Neobrutalist Utilities */
+.rg-card {
+  padding: 32px;
+  border: var(--theme-border);
+  box-shadow: var(--theme-shadow);
+  background: var(--theme-bg);
+}
+
+.rg-card.pink { background: var(--theme-pink); }
+.rg-card.green { background: var(--theme-green); }
+.rg-card.yellow { background: var(--theme-yellow); }
+.rg-card.black { background: var(--theme-ink) !important; color: var(--theme-bg) !important; }
+.rg-card.black h3, .rg-card.black .num { color: var(--theme-bg) !important; }
+
+.rg-label {
+  display: inline-block;
+  padding: 6px 12px;
+  background: var(--theme-ink) !important;
+  color: var(--theme-bg) !important;
+  font-family: var(--theme-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}

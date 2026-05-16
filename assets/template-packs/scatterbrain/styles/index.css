@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Shrikhand&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Noto+Serif+SC:wght@400;700;900&display=swap");
+
+:root {
+  --theme-bg: #f7f5f0;
+  --theme-cork: linear-gradient(135deg, #e8ddd0, #c9b8a0);
+  --theme-ink: #2d2a26;
+  
+  --theme-yellow: #ffe066;
+  --theme-blue: #a5d8ff;
+  --theme-pink: #ffc9c9;
+  --theme-green: #b2f2bb;
+  --theme-orange: #ffcc80;
+  
+  --theme-shadow: rgba(45, 42, 38, .18);
+  
+  --theme-display: "Shrikhand", "Noto Serif SC", serif;
+  --theme-body: "Zilla Slab", "Noto Serif SC", serif;
+  --theme-hand: "Caveat", "Noto Serif SC", cursive;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  color: var(--theme-ink) !important;
+  font-family: var(--theme-body);
+  background: var(--theme-bg) !important;
+}
+
+.slidev-layout .my-auto.w-full:has(> .sb-page) {
+  height: 100%;
+  min-height: 0;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--theme-ink);
+  font-family: var(--theme-display);
+  letter-spacing: 0;
+  line-height: 1.1;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+h1 { font-size: 50px; }
+h2 { font-size: 50px; }
+h3 { font-size: 42px; }
+
+p {
+  margin: 20px 0 0;
+  font-size: 21px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+strong {
+  font-weight: 700;
+  text-decoration: underline wavy var(--theme-orange);
+}
+
+ul, ol {
+  margin: 24px 0 0;
+  padding-left: 1.2em;
+}
+
+li {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+blockquote {
+  margin: 32px 0 0;
+  border-left: 0;
+  padding: 0;
+  font-family: var(--theme-hand);
+  font-size: 38px;
+  line-height: 1.2;
+  transform: rotate(-1deg);
+  color: var(--theme-ink);
+}
+
+code {
+  font-family: var(--theme-hand);
+  font-size: 1.1em;
+  background: var(--theme-yellow);
+  padding: 2px 6px;
+  box-shadow: 2px 2px 0 var(--theme-shadow);
+}
+
+/* 共享容器 */
+.sb-page {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 56px 72px;
+  background: var(--theme-bg) !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.sb-page.cork {
+  background: var(--theme-cork) !important;
+}
+
+.sb-body {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Post-it Utility */
+.sb-postit {
+  padding: 28px;
+  background: var(--theme-yellow);
+  box-shadow: 4px 7px 20px var(--theme-shadow);
+  transform: rotate(var(--rot, -1deg));
+  color: var(--theme-ink);
+}

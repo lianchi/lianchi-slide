@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;700;900&display=swap");
+
+:root {
+  --theme-bg: #f0c8a0;
+  --theme-bg-alt: #e8b88e;
+  --theme-light: #f7dec6;
+  --theme-ink: #1a1a1a;
+  
+  --theme-fg: var(--theme-ink);
+  
+  --theme-display: "Syne", "Noto Sans SC", sans-serif;
+  --theme-body: "Space Grotesk", "Noto Sans SC", sans-serif;
+  --theme-mono: "JetBrains Mono", "Noto Sans Mono", monospace;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-body);
+  background: var(--theme-bg);
+}
+
+.slidev-layout .my-auto.w-full:has(> .pf-page) {
+  height: 100%;
+  min-height: 0;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--theme-fg);
+  font-family: var(--theme-display);
+  letter-spacing: -0.01em;
+  line-height: 0.88;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+  font-weight: 800;
+}
+
+h1 { font-size: 47px; }
+h2 { font-size: 45px; }
+h3 { font-size: 36px; }
+
+p {
+  margin: 20px 0 0;
+  font-size: 21px;
+  line-height: 1.5;
+  font-weight: 500;
+  max-width: 560px;
+}
+
+strong {
+  font-weight: 800;
+}
+
+ul, ol {
+  margin: 24px 0 0;
+  padding-left: 1.2em;
+}
+
+li {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.9em;
+  background: rgba(26, 26, 22, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* 共享容器 */
+.pf-page {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 56px;
+  background: var(--theme-bg) !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.pf-page.alt {
+  background: var(--theme-bg-alt) !important;
+}
+
+.pf-body {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+/* Rough Boxes */
+.pf-rough {
+  position: relative;
+  padding: 32px;
+  border: 3.5px solid var(--theme-ink);
+  background: var(--theme-light);
+  border-radius: 4px;
+}
+
+.pf-rough::before {
+  content: "";
+  position: absolute;
+  inset: -3.5px;
+  border: 3.5px solid var(--theme-ink);
+  transform: rotate(0.8deg);
+  pointer-events: none;
+  border-radius: 4px;
+}
+
+.pf-blob {
+  position: absolute;
+  border: 3px solid var(--theme-ink);
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  z-index: -1;
+}
+
+.pf-blob::after {
+  content: "";
+  position: absolute;
+  inset: 22%;
+  background: var(--theme-ink);
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}

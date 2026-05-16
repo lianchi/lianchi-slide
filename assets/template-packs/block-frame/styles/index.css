@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+:root {
+  /* 调色板 */
+  --theme-bg: #fffdf5;
+  --theme-fg: #000;
+  --theme-primary: #fe90e8;
+  --theme-secondary: #c0f7fe;
+  --theme-accent: #f7cb46;
+  --theme-green: #99e885;
+  --theme-cream: #ffdc8b;
+  --theme-surface: #fff;
+  --theme-muted: rgba(0, 0, 0, 0.6);
+
+  /* 字体 */
+  --theme-display: "Inter", "Noto Sans SC", sans-serif;
+  --theme-body: "Inter", "Noto Sans SC", sans-serif;
+  --theme-mono: "Space Grotesk", monospace;
+
+  /* 签名特征 */
+  --theme-border: 4px solid var(--theme-fg);
+  --theme-shadow: 8px 8px 0 var(--theme-fg);
+  --theme-shadow-sm: 4px 4px 0 var(--theme-fg);
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  position: relative;
+  padding: 0 !important;
+  overflow: hidden;
+  background: var(--theme-bg) !important;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-body);
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3 {
+  font-family: var(--theme-display);
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  max-width: 920px;
+  margin: 0 0 16px;
+  color: var(--theme-fg);
+  font-size: 57px;
+  font-weight: 900;
+  line-height: .92;
+}
+
+h2 {
+  margin: 0 0 12px;
+  color: var(--theme-fg);
+  font-size: 41px;
+  font-weight: 900;
+  line-height: .96;
+}
+
+h3 {
+  margin: 0 0 8px;
+  color: var(--theme-fg);
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+p {
+  margin: 12px 0 0;
+  font-family: var(--theme-display);
+  color: var(--theme-fg);
+  font-size: 20px;
+  line-height: 1.45;
+}
+
+strong {
+  font-weight: 700;
+}
+
+em {
+  color: var(--theme-primary);
+  font-style: italic;
+}
+
+/* 列表 */
+ul, ol {
+  margin: 16px 0 0;
+  padding-left: 1.2em;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+li::marker {
+  color: var(--theme-accent);
+}
+
+/* 引用 */
+blockquote {
+  margin: 24px 0 0;
+  padding: 0 0 0 20px;
+  border-left: var(--theme-border);
+  font-size: 24px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+blockquote p {
+  max-width: none;
+  margin: 0;
+}
+
+/* 代码 */
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.9em;
+  background: var(--theme-surface);
+  border: 1px solid var(--theme-fg);
+  padding: 2px 6px;
+}
+
+.slidev-layout pre {
+  margin-top: 24px;
+  border: var(--theme-border);
+  box-shadow: var(--theme-shadow);
+  background: var(--theme-surface);
+}
+
+.slidev-layout pre code {
+  background: none;
+  border: none;
+  padding: 0;
+}

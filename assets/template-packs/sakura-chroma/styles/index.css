@@ -1,0 +1,131 @@
+@import url("https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Big+Shoulders+Display:wght@500;700;800;900&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@500;700&family=Noto+Sans+SC:wght@400;900&display=swap");
+
+:root {
+  --theme-bg: #f1e6cb;      /* Warm Paper */
+  --theme-ink: #3a2516;     /* Deep Brown Ink */
+  
+  --theme-red: #e5392a;
+  --theme-pink: #e54489;
+  --theme-orange: #f09131;
+  --theme-green: #3d9f47;
+  --theme-blue: #3f8bc4;
+  --theme-yellow: #f0bc2a;
+  
+  --theme-border: 3px solid var(--theme-ink);
+  
+  --theme-display: "Big Shoulders Display", "Noto Sans SC", sans-serif;
+  --theme-body: "Albert Sans", "Noto Sans SC", sans-serif;
+  --theme-jp: "Noto Sans JP", sans-serif;
+  --theme-mono: "JetBrains Mono", "Noto Sans Mono", monospace;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  color: var(--theme-ink) !important;
+  font-family: var(--theme-body);
+  background: var(--theme-bg) !important;
+}
+
+.slidev-layout .my-auto.w-full:has(> .sc-page) {
+  height: 100%;
+  min-height: 0;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* Halftone Grain Layer */
+.slidev-layout::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: .16;
+  pointer-events: none;
+  background-image: radial-gradient(circle at 1px 1px, var(--theme-ink) 1px, transparent 1.6px);
+  background-size: 4px 4px;
+  z-index: 100;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--theme-ink);
+  font-family: var(--theme-display);
+  letter-spacing: 0;
+  line-height: 0.85;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+h1 { font-size: 68px; font-weight: 900; }
+h2 { font-size: 43px; font-weight: 800; }
+h3 { font-size: 46px; font-weight: 700; }
+
+p {
+  margin: 16px 0 0;
+  font-size: 20px;
+  line-height: 1.45;
+  font-weight: 500;
+}
+
+.sc-jp {
+  font-family: var(--theme-jp);
+}
+
+strong {
+  font-weight: 700;
+  color: var(--theme-red);
+}
+
+ul, ol {
+  margin: 20px 0 0;
+  padding-left: 1.2em;
+}
+
+li {
+  margin-bottom: 8px;
+  font-size: 19px;
+}
+
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.9em;
+  background: rgba(58, 37, 22, 0.05);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* 共享容器 */
+.sc-page {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 56px 72px;
+  background: var(--theme-bg) !important;
+  color: var(--theme-ink) !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.sc-body {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.sc-micro {
+  font-family: var(--theme-display);
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 8px;
+  color: var(--theme-ink);
+  opacity: .7;
+}

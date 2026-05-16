@@ -1,0 +1,9 @@
+{
+  "slug": "block-frame",
+  "name": "BlockFrame",
+  "visualProfile": "醒目、俏皮、图形化、清新；新粗野主义粗边框、彩色标签、硬阴影、点阵背景和倾斜装饰块",
+  "bestFor": "独立 SaaS 发布、创意机构展示、品牌重塑、非传统技术汇报",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "center", "split"],
+  "components": ["Badge", "CardGrid", "Card"]
+}

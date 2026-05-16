@@ -1,0 +1,9 @@
+{
+  "slug": "pin-and-paper",
+  "name": "Pin and Paper",
+  "visualProfile": "手工、温暖、体贴、文艺；纸张纹理、安全别针插图、手写感 Caveat、强黑线框、暖纸色底和像便签墙一样的排版",
+  "bestFor": "定性研究结果、创始人反思、长篇品牌故事，以及任何需要人情味和温度而非商业抛光感的场景",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default"],
+  "components": ["ScrapGrid", "ScrapCard", "ScrapRow"]
+}

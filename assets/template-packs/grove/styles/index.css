@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=JetBrains+Mono:wght@300;400&family=Noto+Serif+SC:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500&display=swap");
+
+:root {
+  --theme-forest: #192b1b;
+  --theme-paper: #e8e4d6;
+  --theme-cream: #d4cfbf;
+  --theme-ink: #192b1b;
+  --theme-accent: #c8524a;
+  
+  --theme-bg: var(--theme-forest);
+  --theme-fg: var(--theme-cream);
+  
+  --theme-display: "Playfair Display", "Noto Serif SC", serif;
+  --theme-body: "Jost", "Noto Sans SC", sans-serif;
+  --theme-mono: "JetBrains Mono", "Noto Sans Mono", monospace;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-body);
+  background: var(--theme-bg);
+}
+
+.slidev-layout .my-auto.w-full:has(> .gr-page) {
+  height: 100%;
+  min-height: 0;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--theme-fg);
+  font-family: var(--theme-display);
+  letter-spacing: 0;
+  line-height: 1.05;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  font-size: 57px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 38px;
+  margin-bottom: 18px;
+}
+
+h1 em, h2 em, h3 em {
+  font-style: italic;
+  color: var(--theme-accent);
+}
+
+p {
+  margin: 24px 0 0;
+  font-size: 22px;
+  color: var(--theme-fg);
+  line-height: 1.55;
+  opacity: 0.85;
+}
+
+.gr-page.paper p {
+  color: var(--theme-ink);
+}
+
+strong {
+  font-weight: 500;
+}
+
+em {
+  font-style: italic;
+}
+
+ul, ol {
+  margin: 24px 0 0;
+  padding-left: 1.2em;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+li {
+  margin-bottom: 12px;
+}
+
+blockquote {
+  margin: 48px 0 0;
+  font-family: var(--theme-display);
+  font-size: 48px;
+  font-style: italic;
+  line-height: 1.12;
+  color: var(--theme-accent);
+  border: none;
+  padding: 0;
+}
+
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.9em;
+  background: rgba(212, 207, 191, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* 共享容器 */
+.gr-page {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 64px 72px;
+  background: var(--theme-forest) !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.gr-page.paper {
+  background: var(--theme-paper) !important;
+  color: var(--theme-ink) !important;
+}
+
+.gr-page.paper h1, 
+.gr-page.paper h2, 
+.gr-page.paper h3 {
+  color: var(--theme-ink) !important;
+}
+
+.gr-page.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0;
+}
+
+.gr-topbar {
+  position: absolute;
+  left: 64px;
+  right: 64px;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--theme-mono);
+  color: var(--theme-paper);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.gr-topbar { top: 44px; }
+
+.gr-kicker {
+  font-family: var(--theme-mono);
+  font-size: 13px;
+  color: var(--theme-paper);
+  opacity: 0.5;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.gr-body {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  padding-top: 48px;
+}

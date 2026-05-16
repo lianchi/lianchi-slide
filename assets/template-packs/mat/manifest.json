@@ -1,0 +1,9 @@
+{
+  "slug": "mat",
+  "name": "Mat",
+  "visualProfile": "温暖、现代、考究、触感、世纪中叶；深森林绿主场、暖橙点亮、Bricolage Grotesque 粗圆标题、DM Sans 正文、胶囊与矩形标签、产品式布局与静态资料面板",
+  "bestFor": "设计工作室凭证、建筑与室内品牌、陶瓷和手工艺品，以及任何希望具备世纪中叶触感而非冰冷数字质感的场景",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "split"],
+  "components": ["TagRow", "Tag", "MetricGrid", "MetricCard", "Panel", "WoodDot"]
+}

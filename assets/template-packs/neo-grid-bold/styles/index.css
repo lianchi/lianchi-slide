@@ -1,0 +1,132 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;700&display=swap");
+
+:root {
+  --theme-bg: #ecece8;
+  --theme-ink: #0a0a0a;
+  --theme-paper: #f5f4ef;
+  --theme-accent: #e6ff3d;
+  --theme-muted: #8a8a85;
+  
+  --theme-fg: var(--theme-ink);
+  
+  --theme-display: "Space Grotesk", "Noto Sans SC", sans-serif;
+  --theme-mono: "JetBrains Mono", "Noto Sans Mono", monospace;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-display);
+  background: var(--theme-bg);
+}
+
+.slidev-layout .my-auto.w-full:has(> .ng-page) {
+  height: 100%;
+  min-height: 0;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--theme-fg);
+  font-family: var(--theme-display);
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+  text-transform: uppercase;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+  font-weight: 700;
+}
+
+h1 { font-size: 57px; }
+h2 { font-size: 38px; }
+h3 { font-size: 32px; }
+
+p {
+  margin: 16px 0 0;
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+strong {
+  font-weight: 700;
+}
+
+em {
+  font-style: italic;
+}
+
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.9em;
+  background: rgba(10, 10, 10, 0.05);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* 共享容器 */
+.ng-page {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 40px;
+  background: var(--theme-bg) !important;
+}
+
+/* Grid System */
+.ng-grid {
+  position: absolute;
+  inset: 40px;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  gap: 12px;
+}
+
+/* Card Elements */
+.ng-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--theme-paper);
+  border: 2px solid var(--theme-ink);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ng-card.ink { background: var(--theme-ink); color: var(--theme-paper); }
+.ng-card.lemon { background: var(--theme-accent); color: var(--theme-ink); }
+
+.ng-label {
+  font-family: var(--theme-mono);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  opacity: .8;
+}
+
+/* Abstract Patterns */
+.ng-pattern {
+  background:
+    radial-gradient(120% 80% at 30% 30%, #2a2a2a 0%, #0a0a0a 70%),
+    repeating-linear-gradient(135deg, rgba(255,255,255,.04) 0 2px, transparent 2px 8px);
+}
+
+.ng-pattern::after {
+  content: "GEN / GEOM";
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  font-family: var(--theme-mono);
+  font-size: 11px;
+  letter-spacing: .12em;
+  color: rgba(255,255,255,.45);
+}

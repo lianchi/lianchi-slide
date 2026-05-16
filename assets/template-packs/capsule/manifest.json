@@ -1,0 +1,9 @@
+{
+  "slug": "capsule",
+  "name": "Capsule",
+  "visualProfile": "俏皮、现代、温暖、清新、有趣；Y2K 胶囊形状、Bodoni 标题、彩色 pill、柔和渐变和模块化圆角卡片",
+  "bestFor": "生活方式品牌、创作者作品集、DTC 发布、轻量技术演示",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "center"],
+  "components": ["Badge", "CardGrid", "Card", "StatGrid", "StatPill"]
+}

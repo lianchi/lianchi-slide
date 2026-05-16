@@ -1,0 +1,186 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@300;400;500&family=Noto+Sans+SC:wght@400;500;700;900&display=swap");
+
+:root {
+  /* 调色板 */
+  --theme-bg: #111111;
+  --theme-fg: #f0ece5;
+  --theme-primary: #e85d26;
+  --theme-secondary: #1a1a18;
+  --theme-accent: #e85d26;
+  --theme-muted: #888880;
+  --theme-surface: rgba(255, 255, 255, 0.02);
+  --theme-border: #282826;
+
+  /* Additional for orange variants */
+  --theme-bg-orange: #e85d26;
+  --theme-fg-orange: #111111;
+  --theme-muted-orange: rgba(17, 17, 17, 0.55);
+  --theme-border-orange: rgba(17, 17, 17, 0.2);
+
+  /* 字体 */
+  --theme-display: "Barlow", "Noto Sans SC", sans-serif;
+  --theme-body: "Barlow", "Noto Sans SC", sans-serif;
+  --theme-mono: "IBM Plex Mono", monospace;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  position: relative;
+  padding: 0 !important;
+  overflow: hidden;
+  background: var(--theme-bg) !important;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-body);
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  color: inherit;
+  font-family: var(--theme-display);
+  font-weight: 900;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  max-width: 12ch;
+  font-size: 57px;
+  line-height: 0.88;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 42px;
+  line-height: 0.95;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 30px;
+  line-height: 1.05;
+  margin-bottom: 12px;
+}
+
+p {
+  margin: 16px 0 0;
+  color: inherit;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+strong {
+  font-weight: 700;
+}
+
+em {
+  font-style: italic;
+}
+
+ul, ol {
+  margin: 16px 0 0;
+  padding-left: 1.2em;
+  color: inherit;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+li::marker {
+  color: var(--local-accent, var(--theme-accent));
+}
+
+blockquote {
+  margin: 32px 0 0;
+  padding: 0;
+  border: none;
+  color: inherit;
+  font-family: var(--theme-display);
+  font-size: 68px;
+  line-height: 1.05;
+}
+
+blockquote p {
+  font-size: inherit;
+  line-height: inherit;
+  max-width: none;
+  margin: 0;
+}
+
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.9em;
+  background: rgba(128, 128, 128, 0.15);
+  padding: 2px 6px;
+  border-radius: 2px;
+}
+
+.slidev-layout pre {
+  margin-top: 24px;
+  border: 1px solid var(--local-border, var(--theme-border));
+  background: var(--theme-surface);
+}
+
+.slidev-layout pre code {
+  background: none;
+  padding: 0;
+}
+
+/* ========== 布局共享类 ========== */
+
+.bs-page {
+  position: relative;
+  min-height: 100%;
+  padding: 30px 54px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.tone-dark {
+  background: var(--theme-bg) !important;
+  color: var(--theme-fg) !important;
+  --local-border: var(--theme-border);
+  --local-accent: var(--theme-accent);
+  --local-muted: var(--theme-muted);
+}
+
+.tone-orange {
+  background: var(--theme-bg-orange) !important;
+  color: var(--theme-fg-orange) !important;
+  --local-border: var(--theme-border-orange);
+  --local-accent: var(--theme-fg-orange);
+  --local-muted: var(--theme-muted-orange);
+}
+
+.tone-light {
+  background: #ffffff !important;
+  color: #111111 !important;
+  --local-border: rgba(17, 17, 17, 0.2);
+  --local-accent: var(--theme-primary);
+  --local-muted: rgba(17, 17, 17, 0.55);
+}
+
+.bs-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-family: var(--theme-mono);
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: inherit;
+  opacity: 0.85;
+}
+
+.bs-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}

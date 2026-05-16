@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@300;400;500&family=Noto+Sans+SC:wght@400;900&display=swap");
+
+:root {
+  --theme-bg: #1c1c1c;      /* Carbon Black */
+  --theme-acid: #f5d200;    /* Acid Yellow */
+  
+  --theme-display: "Barlow", "Noto Sans SC", sans-serif;
+  --theme-mono: "IBM Plex Mono", "Noto Sans Mono", monospace;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  color: var(--theme-acid) !important;
+  font-family: var(--theme-display);
+  background: var(--theme-bg) !important;
+}
+
+.slidev-layout .my-auto.w-full:has(> .sd-page) {
+  height: 100%;
+  min-height: 0;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: inherit;
+  font-family: var(--theme-display);
+  letter-spacing: -0.02em;
+  line-height: 0.82;
+  margin: 0;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+h1 { font-size: 63px; }
+h2 { font-size: 42px; }
+h3 { font-size: 40px; }
+
+p {
+  margin: 20px 0 0;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+strong {
+  font-weight: 900;
+  background: var(--theme-acid);
+  color: var(--theme-bg);
+  padding: 0 4px;
+}
+
+ul, ol {
+  margin: 24px 0 0;
+  padding-left: 1.2em;
+}
+
+li {
+  margin-bottom: 12px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+blockquote {
+  margin: 32px 0 0;
+  border-left: 10px solid var(--theme-acid);
+  padding: 8px 32px;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.85em;
+  border: 1px solid currentColor;
+  padding: 2px 6px;
+}
+
+/* 共享容器 */
+.sd-page {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 80px 64px;
+  background: var(--theme-bg) !important;
+  color: var(--theme-acid) !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.sd-page.acid {
+  background: var(--theme-acid) !important;
+  color: var(--theme-bg) !important;
+}
+
+.sd-page.acid code {
+  border-color: var(--theme-bg);
+}
+
+.sd-body {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+

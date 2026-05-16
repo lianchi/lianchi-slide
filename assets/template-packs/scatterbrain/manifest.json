@@ -1,0 +1,9 @@
+{
+  "slug": "scatterbrain",
+  "name": "Scatterbrain",
+  "visualProfile": "俏皮、创意、温暖、刻意凌乱、工作坊；便利贴、软木板、Shrikhand 标题、Zilla Slab 正文、Caveat 手写、彩色纸片旋转和白板式思考痕迹",
+  "bestFor": "头脑风暴、创意工作坊、艺术指导审查，以及展示正在进行中的思考而不是抛光结论的场景",
+  "styleEntry": "styles/index.css",
+  "layouts": ["corkboard", "default"],
+  "components": ["IdeaGrid", "PostIt"]
+}

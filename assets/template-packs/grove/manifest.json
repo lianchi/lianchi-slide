@@ -1,0 +1,9 @@
+{
+  "slug": "grove",
+  "name": "Grove",
+  "visualProfile": "有机、考究、温暖、文艺、自然；森林绿与羊皮纸对照、Playfair Display 斜体标题、Jost 轻体正文、细线分隔、侧边栏提示和长留白",
+  "bestFor": "可持续发展、健康品牌、户外自然产品、酒庄餐厅、文艺报告，以及任何想表达沉淀而非催促的科技或商业演讲",
+  "styleEntry": "styles/index.css",
+  "layouts": ["cover", "default", "split"],
+  "components": ["SideRail", "MetricList", "MetricRow", "Panel"]
+}

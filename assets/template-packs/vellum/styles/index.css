@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Courier+Prime:wght@400;700&family=DM+Sans:wght@300;400;500&family=Noto+Serif+SC:wght@400;700;900&display=swap");
+
+:root {
+  --theme-bg: #2a3870;      /* Scholarly Navy */
+  --theme-fg: #e8d85c;      /* Scholarly Gold */
+  --theme-accent: #f5e168;  /* Bright Gold */
+  
+  --theme-display: "Cormorant Garamond", "Noto Serif SC", serif;
+  --theme-body: "DM Sans", "Noto Sans SC", sans-serif;
+  --theme-mono: "Courier Prime", "Courier New", monospace;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-body);
+  background: var(--theme-bg) !important;
+}
+
+.slidev-layout .my-auto.w-full:has(> .vl-page) {
+  height: 100%;
+  min-height: 0;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: inherit;
+  font-family: var(--theme-display);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 0.95;
+  margin: 0;
+}
+
+h1 { font-size: 63px; }
+h2 { font-size: 43px; }
+h3 { font-size: 42px; }
+
+em {
+  font-style: normal;
+  color: var(--theme-accent);
+}
+
+p {
+  margin: 24px 0 0;
+  font-size: 22px;
+  line-height: 1.6;
+  opacity: .8;
+}
+
+strong {
+  font-weight: 500;
+  color: var(--theme-accent);
+}
+
+ul, ol {
+  margin: 32px 0 0;
+  padding-left: 1.2em;
+}
+
+li {
+  margin-bottom: 16px;
+  font-size: 21px;
+}
+
+blockquote {
+  margin: 40px 0 0;
+  border: 0;
+  padding: 0;
+  font-family: var(--theme-display);
+  font-size: 48px;
+  font-style: italic;
+  line-height: 1.1;
+  color: var(--theme-accent);
+}
+
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.85em;
+  background: rgba(232, 216, 92, 0.1);
+  padding: 2px 6px;
+}
+
+/* 共享容器 */
+.vl-page {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 80px 72px;
+  background: var(--theme-bg) !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.vl-body {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}

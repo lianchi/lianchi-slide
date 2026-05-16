@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap");
+
+:root {
+  --theme-bg: #008080;         /* Classic Teal Desktop */
+  --theme-surface: #c0c0c0;    /* Win95 Gray */
+  --theme-ink: #000000;
+  --theme-blue: #000080;
+  --theme-blue-light: #1084d0;
+  --theme-shadow-light: #ffffff;
+  --theme-gray: #808080;
+  
+  --theme-fg: var(--theme-ink);
+  
+  --theme-display: "Press Start 2P", cursive;
+  --theme-body: "VT323", monospace;
+  --theme-mono: "VT323", monospace;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  color: var(--theme-fg) !important;
+  font-family: var(--theme-body);
+  background: var(--theme-bg) !important;
+}
+
+.slidev-layout .my-auto.w-full:has(> .rw-page) {
+  height: 100%;
+  min-height: 0;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* CRT Scanlines Layer */
+.slidev-layout::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(0,0,0,.03) 0 1px, transparent 1px 3px);
+  z-index: 100;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--theme-fg);
+  font-family: var(--theme-display);
+  letter-spacing: 0;
+  line-height: 1.2;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+h1 { font-size: 22px; text-transform: uppercase; }
+h2 { font-size: 17px; }
+h3 { font-size: 18px; }
+
+p {
+  margin: 16px 0 0;
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+strong {
+  font-weight: 700;
+  color: var(--theme-blue);
+}
+
+ul, ol {
+  margin: 20px 0 0;
+  padding-left: 1.5em;
+}
+
+li {
+  margin-bottom: 8px;
+  font-size: 22px;
+}
+
+blockquote {
+  margin: 32px 0 0;
+  background: #fff;
+  border: 2px inset var(--theme-gray);
+  padding: 20px;
+  font-family: var(--theme-mono);
+  font-size: 24px;
+}
+
+code {
+  font-family: var(--theme-mono);
+  font-size: 0.9em;
+  background: #eee;
+  padding: 2px 4px;
+  border: 1px solid var(--theme-gray);
+}
+
+/* 共享容器 */
+.rw-page {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 40px;
+  background: transparent !important;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Bevel Effects */
+.rw-outset {
+  background: var(--theme-surface);
+  border: 2px solid var(--theme-shadow-light);
+  border-right-color: var(--theme-ink);
+  border-bottom-color: var(--theme-ink);
+  box-shadow: inset 1px 1px 0 var(--theme-shadow-light), inset -1px -1px 0 var(--theme-gray);
+}

@@ -1,0 +1,148 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Work+Sans:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;700;900&display=swap");
+
+:root {
+  --theme-bg: #f2eedf;      /* Warm Cream Paper */
+  --theme-paper-dk: #ece6d2;
+  --theme-ink: #2a241b;     /* Deep Charcoal Ink */
+  --theme-soft: #5c5345;    /* Muted Bronze */
+  
+  --theme-pink: #e1a4c2;
+  --theme-lemon: #d6dd63;
+  --theme-blush: #e8c9b6;
+  --theme-sage: #b7c7a8;
+  
+  --theme-display: "Cormorant Garamond", "Noto Serif SC", serif;
+  --theme-body: "Work Sans", "Noto Sans SC", sans-serif;
+}
+
+/* ========== 母版：全局基底 ========== */
+
+.slidev-layout {
+  padding: 0 !important;
+  color: var(--theme-ink) !important;
+  font-family: var(--theme-body);
+  background: var(--theme-bg) !important;
+}
+
+.slidev-layout .my-auto.w-full:has(> .se-page) {
+  height: 100%;
+  min-height: 0;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* ========== 母版：标准 Markdown 元素 ========== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: inherit;
+  font-family: var(--theme-display);
+  letter-spacing: -0.01em;
+  line-height: 0.95;
+  margin: 0;
+  font-weight: 500;
+}
+
+h1 { font-size: 63px; }
+h2 { font-size: 43px; }
+h3 { font-size: 42px; }
+
+em {
+  font-style: italic;
+  font-family: var(--theme-display);
+  color: var(--theme-soft);
+}
+
+p {
+  margin: 20px 0 0;
+  font-size: 21px;
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+strong {
+  font-weight: 600;
+  color: var(--theme-soft);
+}
+
+ul, ol {
+  margin: 24px 0 0;
+  padding-left: 1.2em;
+}
+
+li {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+blockquote {
+  margin: 40px 0 0;
+  border-left: 1px solid var(--theme-soft);
+  padding: 8px 32px;
+  font-family: var(--theme-display);
+  font-size: 34px;
+  font-style: italic;
+  line-height: 1.2;
+  color: var(--theme-soft);
+}
+
+code {
+  font-family: monospace;
+  font-size: 0.85em;
+  background: var(--theme-paper-dk);
+  padding: 2px 6px;
+  color: var(--theme-soft);
+}
+
+/* 共享容器 */
+.se-page {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 80px 80px 100px;
+  background: var(--theme-bg) !important;
+  color: var(--theme-ink) !important; /* 强制深色文字 */
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--theme-ink) !important;
+  font-family: var(--theme-display);
+  letter-spacing: -0.01em;
+  line-height: 0.95;
+  margin: 0;
+  font-weight: 500;
+}
+
+.se-body {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.se-eyebrow {
+  position: absolute;
+  top: 60px;
+  left: 80px;
+  font-family: var(--theme-body);
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: .6;
+}
+
+
+/* Dropcap Utility */
+.se-dropcap::first-letter {
+  float: left;
+  padding-right: 12px;
+  font-size: 100px;
+  line-height: .85;
+  font-family: var(--theme-display);
+  font-weight: 500;
+  color: var(--theme-ink);
+}
